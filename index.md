@@ -24,4 +24,4 @@ The premium upgrade is processed entirely by Google Play.
 We do not collect or store payment information.
 
 ## Contact
-For any questions: danieleiovine@[tuaemail].com
+For any questions: danigog@gmail.com
