@@ -2,7 +2,7 @@
 
 **App:** PonyVolt — OBD Telemetry (`it.di.mache_telem_real`)
 **Foreground service type:** `connectedDevice`
-**Privacy policy:** [see here](https://danigog.github.io/mache-telemetry-privacy/)
+**Privacy policy:** [see here](https://danigog.github.io/ponyvolt-privacy/)
 
 ## What the app does
 
